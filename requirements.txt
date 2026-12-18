@@ -1,0 +1,16 @@
+fastapi
+python-dotenv
+uvicorn
+python-multipart
+langchain-core
+langchain-classic
+langchain-community
+langchain-groq
+rank_bm25
+ddgs
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers[onnx]
+markitdown[docx,pptx,xlsx,xls,outlook]
+pypdfium2
+pageindex
